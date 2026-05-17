@@ -1,0 +1,9 @@
+*ko
+*.o
+*.dtbo
+*.mp3
+*.cmd
+*.symvers
+*.order
+*.mod
+*.mod.c
